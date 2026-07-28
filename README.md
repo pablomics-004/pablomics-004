@@ -50,3 +50,10 @@ Statistical models and methods, Network theory, Systems biomedicine, Computation
 
 * Spanish: native
 * English: B2 (TOEFL-ITP: 610)
+
+---
+## Outside the lab
+
+I really enjoy to read scifi, fantasy and realism books 📚​, as well as watching anime ​💻​🈵​ (AoT, Pyscho Pass and Lord of Mysteries big fan!). My favorite films are Blade Runner 2049, Arrival and Sueño en Otro Idioma 😁✌️.
+
+Doing sport is a key part of my day, recently I've trying Kung Fu 🥋 as a hobby in addition to hitting the gym 💪👀.
