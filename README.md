@@ -56,4 +56,4 @@ Statistical models and methods, Network theory, Systems biomedicine, Computation
 
 I really enjoy to read scifi, fantasy and realism books 📚​, as well as watching anime ​💻​🈵​ (AoT, Pyscho Pass and Lord of Mysteries big fan!). My favorite films are Blade Runner 2049, Arrival and Sueño en Otro Idioma 😁✌️.
 
-Doing sport is a key part of my day, recently I've been doing Kung Fu 🥋 as a hobby along side the gym 💪👀.
+Doing sport is a key part of my day, and hitting the gym is one of my favorite activities.
