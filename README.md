@@ -1,6 +1,6 @@
 # Howdy! I'm Pablo Salazar-Méndez
 
-I'm a third year [Genomic Sciences](https://www.lcg.unam.mx) undergrad at the [National Autonomus University of Mexico's (UNAM)](https://www.unam.mx) [Center for Genomic Sciences](https://www.ccg.unam.mx/en/). I have a keen interest in bioinformatics, computational biology and probabilistic modelling.
+I'm a third year [Genomic Sciences](https://www.lcg.unam.mx) undergrad at the [National Autonomus University of Mexico's (UNAM)](https://www.unam.mx) [Center for Genomic Sciences](https://www.ccg.unam.mx/en/). I have a keen interest in bioinformatics, computational biology and synthetic biology.
 
 ---
 ## Research
@@ -56,4 +56,4 @@ Statistical models and methods, Network theory, Systems biomedicine, Computation
 
 I really enjoy to read scifi, fantasy and realism books 📚​, as well as watching anime ​💻​🈵​ (AoT, Pyscho Pass and Lord of Mysteries big fan!). My favorite films are Blade Runner 2049, Arrival and Sueño en Otro Idioma 😁✌️.
 
-Doing sport is a key part of my day, and hitting the gym is one of my favorite activities.
+Doing sport is a key part of my day, and hitting the gym is one of my favorite activities together with spend a great time with friends.
